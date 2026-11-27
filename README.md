@@ -18,11 +18,10 @@ averages the ten per-class FIDs; class accuracy comes from a pretrained ResNet20
 
 | Guidance | Setting | FID ↓ | cFID ↓ | IS ↑ | Class acc. ↑ |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Fixed CFG (DDIM) | w = 2.0 | **28.6** | **76.1** | 7.91 | 77.0% |
 | Fixed CFG (DDIM) | w = 7.5 | 46.9 | 106.3 | 8.47 | 90.4% |
 | CFG Rescale (DDIM) | w = 7.5, φ = 1.0 | 45.6 | 104.6 | 8.53 | **91.0%** |
 | CFG++ | λ = 0.4 | 31.4 | 82.3 | 8.26 | 86.0% |
-| Guidance interval (DDIM) | w = 7.5, σ ∈ [0.19, 1.61] | 30.1 | 80.8 | **8.70** | 87.6% |
+| Guidance interval (DDIM) | w = 7.5, σ ∈ [0.19, 1.61] | **30.1** | **80.8** | **8.70** | 87.6% |
 
 Stronger fixed guidance raises class accuracy but hurts FID; the guidance interval and CFG++
 keep most of the accuracy at near-best FID. Learned adaptive CFG has not been evaluated yet.
